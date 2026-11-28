@@ -5,7 +5,7 @@ html.gradient {
     background: linear-gradient(#CDCDCD, #F0F0F6 80%) no-repeat;
 }
 
-body { font-size: 10pt; }
+body { font-size: 12pt; }
 td:first-child { text-align: right; }
 h1 { font-size: 125%; padding: 1em; }
 h1, h2, h3, p { margin: 0.5em; }
@@ -23,8 +23,9 @@ tbody tr:nth-child(odd) td, tbody tr:nth-child(odd) th { background-color: #F0F0
 .pub_report td:first-child { text-align: left; }
 .pub_report td { text-align: center; }
 
+.imps th { text-align: center; }
 .features td:first-child { text-align: left; }
-.features td { text-align: right; }
+.imps td, .features td { text-align: right; }
 
 ul { margin-top: .5em; }
 
@@ -62,4 +63,29 @@ ul { margin-top: .5em; }
     padding: 2px;
     background-color: #fee;
     opacity: 0.80;
+}
+
+.field {
+    float: left;
+    margin: 1em;
+}
+
+.multiadd * {
+    font-size: 16px;
+}
+
+.multiadd .group {
+    border: 1px solid blue;
+    margin: 1em;
+}
+
+.multiadd .label {
+    border: 1px solid red;
+    width: 10em;
+    text-align: right;
+    font-weight: bold;
+}
+
+.multiadd .field {
+    border: 1px solid red;
 }
